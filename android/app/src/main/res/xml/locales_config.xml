@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Per-app language, SPEC.md invariant 9.
+
+  On API 33+ the system settings app reads this list to offer a per-app language picker; below that
+  AppCompat reads it for the same purpose. `LocaleApplier` is what the app's own switcher calls, and
+  it works on every supported version regardless.
+
+  `hi` is listed before values-hi/strings.xml exists. Selecting it resolves to values/ and shows
+  English, which is the documented behaviour of a locale with no resources, and it is the state the
+  product is in until a native speaker writes the Hindi — see docs/CONVENTIONS.md. Listing it now means
+  the translated file activates with no code and no manifest change.
+-->
+<locale-config xmlns:android="http://schemas.android.com/apk/res/android">
+    <locale android:name="en" />
+    <locale android:name="hi" />
+</locale-config>

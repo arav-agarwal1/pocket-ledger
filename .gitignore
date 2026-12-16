@@ -1,0 +1,44 @@
+# ── secrets ─────────────────────────────────────────────────────────────
+*.jks
+*.keystore
+*.p12
+.env
+.env.*
+!.env.example
+local.properties
+google-services.json
+*service-account*.json
+
+# ── android / gradle ────────────────────────────────────────────────────
+.gradle/
+.kotlin/
+build/
+captures/
+.cxx/
+.externalNativeBuild/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.hprof
+
+# ── python / api ────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+*.egg-info/
+
+# ── ide / os ────────────────────────────────────────────────────────────
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,28 @@
+# Local development only. Hard rule: local development never connects to a real dev
+# or production database — not once, not "just to check". The port is bound to
+# 127.0.0.1 on purpose, so nothing off this machine can reach it.
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: ledger-mysql
+    restart: unless-stopped
+    command: >
+      --character-set-server=utf8mb4
+      --collation-server=utf8mb4_0900_ai_ci
+    environment:
+      MYSQL_ROOT_PASSWORD: ledger-root-change-me
+      MYSQL_DATABASE: ledger
+      MYSQL_USER: ledger
+      MYSQL_PASSWORD: ledger-change-me
+    ports:
+      - "127.0.0.1:3307:3306"
+    volumes:
+      - ledger-mysql-data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "127.0.0.1", "-uroot", "-pledger-root-change-me"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+volumes:
+  ledger-mysql-data:

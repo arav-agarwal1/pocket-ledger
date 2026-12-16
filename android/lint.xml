@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<lint>
+    <!-- Google downloadable-font certificates are base64, not natural-language copy. -->
+    <issue id="Typos">
+        <ignore path="app/src/main/res/values/font_certs.xml" />
+    </issue>
+
+    <!-- targetSdk 35 is a locked release contract; compileSdk is already current. -->
+    <issue id="OldTargetApi" severity="ignore" />
+
+    <!--
+      The phase-0 toolchain is deliberately pinned and interlocked (AGP supplies Kotlin and
+      Hilt constrains it). Dependency upgrades are separate reviewed work, not lint autofixes.
+    -->
+    <issue id="GradleDependency" severity="ignore" />
+    <issue id="NewerVersionAvailable" severity="ignore" />
+</lint>

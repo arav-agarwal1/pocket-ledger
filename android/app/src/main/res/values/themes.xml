@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Window-level theme only — everything the merchant sees is Compose, themed by
+     ui/theme/Theme.kt. This exists so the window before first frame is not grey. -->
+<resources>
+    <style name="Theme.PocketLedger" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowBackground">@color/surface_white</item>
+        <item name="android:statusBarColor">@color/surface_white</item>
+        <item name="android:navigationBarColor">@color/surface_white</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <!-- The cold-start frame, and the only one there is.
+
+         `androidx.core.splashscreen` renders this on every supported API level and forwards these
+         attributes to the platform's own on Android 12+, where the system draws a splash whether
+         the app asks for one or not. That forwarding is the point. This theme and the v31 copy of
+         it used to describe the same frame twice: the system drew the wordmark in its masked icon
+         slot, then Compose redrew it at 82% of the screen width, so one continuous amber field had
+         the wordmark change size and position partway through. That is the flicker.
+
+         `postSplashScreenTheme` is what `installSplashScreen()` swaps to, before AppCompat reads a
+         single attribute, so the activity spends no frame on a non-AppCompat theme.
+
+         How long the frame stays is `MainActivity`'s and is not a property of this file. -->
+    <style name="Theme.PocketLedger.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/brand_amber_500</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/splash_wordmark</item>
+        <item name="postSplashScreenTheme">@style/Theme.PocketLedger</item>
+        <!-- `android:windowBackground` is deliberately NOT overridden. `Theme.SplashScreen` points
+             it at a layer-list of the same amber and the same wordmark at the same 288dp, so below
+             API 31 — where the launch window is all there is until the library's own splash view
+             is attached — process start already shows the finished frame rather than a bare amber
+             field that the mark then appears on. A flat colour here would put the flicker back at
+             the other end. -->
+        <item name="android:statusBarColor">@color/brand_amber_500</item>
+        <item name="android:navigationBarColor">@color/brand_amber_500</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>

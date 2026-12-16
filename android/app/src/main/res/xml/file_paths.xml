@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  What the FileProvider will hand to another app, and nothing else.
+
+  Three directories, each for one thing:
+  - statements/ — SPEC.md §8.1's PDFs, emptied on every app start
+  - exports/    — §8.3's JSON bundle, emptied on every app start
+  - photos/     — §9's camera capture target, so ActivityResultContracts.TakePicture has
+                  somewhere to write. The cache path only; filesDir/photos/ holds the
+                  merchant's own copies and is deliberately not shared.
+
+  Nothing here exposes the database, the token store or filesDir. A FileProvider path is a
+  grant, so a broader one would be an app the merchant shares a statement with being able to
+  ask for his khata file too.
+-->
+<paths>
+    <cache-path name="statements" path="statements/" />
+    <cache-path name="exports" path="exports/" />
+    <cache-path name="camera" path="camera/" />
+</paths>

@@ -1,0 +1,398 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Pocket Ledger — v1 English strings. CANONICAL SOURCE for all user-visible copy.
+  Path: android/app/src/main/res/values/strings.xml
+
+  Rules
+  - No user-visible string may exist in Kotlin. If it is not here, it does not ship.
+  - Sentence case everywhere. No exclamation marks. No emoji.
+  - Never "please". Never "successfully". Never "simply" / "just" / "easy".
+  - Errors say what happened, then what to do. No error codes shown to merchants.
+  - Money is always formatted through the Indian grouping formatter, never string-concat.
+  - Translations go in values-<lang>/strings.xml. Keys never change once shipped.
+-->
+<resources>
+
+    <!-- ═══════════════ app + common ═══════════════ -->
+    <string name="app_name">Pocket Ledger</string>
+    <string name="common_save">Save</string>  <!--short-->
+    <string name="common_cancel">Cancel</string>  <!--short-->
+    <string name="common_done">Done</string>  <!--short-->
+    <string name="common_back">Back</string>  <!--short-->
+    <string name="common_skip">Skip for now</string>
+    <string name="common_edit">Edit</string>  <!--short-->
+    <string name="common_delete">Delete</string>  <!--short-->
+    <string name="common_close">Close</string>  <!--short-->
+    <string name="common_today">Today</string>
+    <string name="common_yesterday">Yesterday</string>
+    <string name="common_remove">Remove</string>
+    <string name="common_loading">Loading</string>
+
+    <!-- ═══════════════ onboarding ═══════════════ -->
+    <string name="onboarding_1_title">Write udhaar, keep your hisaab</string>
+    <string name="onboarding_1_body">Who took how much, and when they paid. All in one place.</string>
+    <string name="onboarding_2_title">Know what you\'re owed</string>
+    <string name="onboarding_2_body">See every customer\'s balance at a glance, and your total for the week or month.</string>
+    <string name="onboarding_3_title">Send the hisaab on WhatsApp</string>
+    <string name="onboarding_3_body">Share a clean statement with any customer. No arguments about who owes what.</string>
+    <string name="onboarding_no_permissions">Needs no permissions</string>
+    <string name="onboarding_get_started">Get started</string>
+    <string name="onboarding_have_account">Already have a ledger? Sign in with your number</string>
+    <string name="onboarding_consent">By continuing you agree to our terms and privacy policy.</string>
+
+    <!--
+      §12b — five coach marks over the khata itself, on first open only.
+      Each names a control that is on screen and spotlit while its line is read. Keep them to one
+      short sentence: a merchant reads these standing behind a counter, and a sixth tip would be
+      the first one nobody reads.
+    -->
+    <string name="tips_step_counter">%1$d of %2$d</string>  <!--short-->
+    <string name="tips_skip">Skip</string>  <!--short-->
+    <string name="tips_next">Next</string>  <!--short-->
+    <string name="tips_done">Got it</string>  <!--short-->
+    <string name="tips_shop_title">Your shop</string>
+    <string name="tips_shop_body">Tap the name to switch shops, or add another one.</string>
+    <string name="tips_search_title">Find anyone fast</string>
+    <string name="tips_search_body">Search by name or by the last digits of a number.</string>
+    <string name="tips_add_customer_title">Add a customer</string>
+    <string name="tips_add_customer_body">Start here. Add a name, then record what they took.</string>
+    <string name="tips_summary_title">Your hisaab</string>
+    <string name="tips_summary_body">Totals for today, this week and this month.</string>
+    <string name="tips_profile_title">Your settings</string>
+    <string name="tips_profile_body">Your name, language, backup and ledger settings live here.</string>
+
+    <!-- ═══════════════ language ═══════════════ -->
+    <string name="language_english">English</string>  <!--short-->
+    <string name="language_hindi">हिंदी</string>  <!--short-->
+
+    <!-- ═══════════════ shop setup ═══════════════ -->
+    <string name="shop_setup_title">Shop name</string>
+    <string name="shop_setup_subtitle">This appears on the statements you send</string>
+    <string name="shop_setup_name_hint">Sharma Kirana Store</string>
+    <string name="shop_setup_city_hint">City (optional)</string>
+    <string name="shop_setup_privacy">Your ledger is saved on this phone and on our server. Only you can see it.</string>
+    <string name="shop_setup_cta">Open my ledger</string>
+    <string name="shop_setup_error_empty">Enter a shop name to continue</string>
+    <string name="shop_add_title">Add a shop</string>
+    <string name="shop_edit_title">Edit shop</string>
+    <string name="shop_switch_title">Switch shop</string>
+    <string name="shop_active_label">Active shop</string>
+
+    <!-- ═══════════════ home / khata ═══════════════ -->
+    <string name="home_receivable">You\'ll get</string>  <!--short-->
+    <string name="home_payable">You\'ll give</string>  <!--short-->
+    <string name="home_search_hint">Search by name or number</string>
+    <string name="home_add_customer">+ New customer</string>
+    <string name="home_settled">Settled up</string>
+    <string name="home_empty_title">Start your first ledger</string>
+    <string name="home_empty_body">Add the name of someone you\'ve given udhaar to.</string>
+    <string name="home_search_empty_title">No customer found</string>
+    <string name="home_search_empty_body">Check the name or number, or add them as a new customer.</string>
+    <string name="home_sort_label">Sorted by</string>  <!--short-->
+    <string name="home_sort_title">Sort customers by</string>
+    <string name="home_sort_outstanding">Amount due</string>  <!--short-->
+    <string name="home_sort_name">Name (A–Z)</string>  <!--short-->
+    <string name="home_sort_recent_activity">Latest activity</string>  <!--short-->
+    <string name="home_sort_oldest_activity">Oldest activity</string>  <!--short-->
+    <string name="home_sort_newest">Recently added</string>  <!--short-->
+    <string name="nav_khata">Ledger</string>  <!--short-->
+    <string name="nav_summary">Hisaab</string>  <!--short-->
+    <string name="nav_settings">Settings</string>  <!--short-->
+
+    <!-- ═══════════════ customer ═══════════════ -->
+    <string name="customer_new_title">New customer</string>
+    <string name="customer_edit_title">Edit customer</string>
+    <string name="customer_name_hint">Name</string>
+    <string name="customer_phone_hint">Phone number (optional)</string>
+    <string name="customer_pick_no_permission">We only see the one contact you pick</string>
+    <string name="customer_opening_balance">Opening balance</string>
+    <string name="customer_opening_balance_help">Carrying over from your paper book? Enter what they already owe.</string>
+    <string name="customer_opening_balance_date">As on</string>
+    <string name="customer_add_phone">+ Add number</string>
+    <string name="customer_you_get">You\'ll get</string>
+    <string name="customer_you_give">You\'ll give</string>
+    <string name="customer_all_settled">All settled</string>
+    <string name="customer_avg_days">Average repayment</string>
+    <string name="customer_send_statement">Send hisaab</string>
+    <string name="customer_add_entry">+ Entry</string>
+    <string name="customer_no_entries_title">No entries yet</string>
+    <string name="customer_no_entries_body">Add the first udhaar or payment for this customer.</string>
+    <string name="customer_error_name_empty">Enter a name</string>
+    <string name="customer_delete_confirm">Remove %1$s from your ledger? The entries stay saved and you can still see them.</string>
+    <string name="customer_delete_has_balance">%1$s still has a balance of %2$s. Remove anyway?</string>
+    <string name="customer_deleted_history">Removed customers</string>
+    <string name="customer_deleted_label">Removed customer</string>
+    <!-- §7.8. The name warning can be overruled; the number one cannot. -->
+    <string name="customer_duplicate_name_title">This name is already in your ledger</string>
+    <string name="customer_duplicate_name_body">%1$s is already a customer in this shop. Open them, or save this as a separate customer.</string>
+    <string name="customer_duplicate_phone_title">This number is already in your ledger</string>
+    <string name="customer_duplicate_phone_body">%1$s already has %2$s. One number belongs to one customer, so add a different number or open them.</string>
+    <string name="customer_duplicate_open">Open %1$s</string>
+    <string name="customer_duplicate_save_anyway">Save anyway</string>
+
+    <!-- ═══════════════ add phone sheet ═══════════════ -->
+    <string name="add_phone_title">Add number</string>
+    <string name="add_phone_body">With a number you can send reminders straight on WhatsApp.</string>
+    <string name="add_phone_country_code">+91</string>
+    <string name="add_phone_hint">98765 43210</string>
+    <string name="add_phone_error_invalid">Enter a 10-digit mobile number</string>
+
+    <!-- ═══════════════ entry ═══════════════ -->
+    <string name="entry_new_title">New entry</string>
+    <string name="entry_edit_title">Edit entry</string>
+    <string name="entry_gave">Gave</string>  <!--short-->
+    <string name="entry_got">Got</string>  <!--short-->
+    <string name="entry_gave_full">You gave udhaar</string>
+    <string name="entry_got_full">You got paid</string>
+    <string name="entry_amount_hint">0</string>
+    <string name="entry_date">Date</string>
+    <string name="entry_note_hint">Note (optional)</string>
+    <string name="entry_save">Save entry</string>
+    <string name="entry_error_zero">Enter an amount</string>
+    <string name="entry_error_future_date">You can\'t add an entry for a future date</string>
+    <string name="entry_opening_label">Opening balance</string>
+    <string name="entry_deleted_label">Removed</string>
+    <string name="entry_edited_label">Edited</string>
+    <string name="entry_view_history">View edit history</string>
+    <string name="entry_history_title">Edit history</string>
+    <string name="entry_history_current">Current value</string>
+    <string name="entry_history_previous">Previous value</string>
+    <string name="entry_delete_confirm">Remove this entry? It stays visible in the ledger, marked as removed.</string>
+    <string name="entry_reverse">Reverse this entry</string>
+    <string name="entry_reverse_confirm">Add an opposite entry to cancel this one out?</string>
+    <string name="entry_show_removed">Show removed entries</string>
+    <string name="entry_hide_removed">Hide removed entries</string>
+    <string name="entry_clock_warning">Your phone\'s date looks wrong. Check it before adding more entries.</string>
+
+    <!-- ═══════════════ summary ═══════════════ -->
+    <string name="summary_title">Hisaab</string>
+    <string name="summary_today">Today</string>
+    <string name="summary_week">This week</string>
+    <string name="summary_month">This month</string>
+    <string name="summary_given">Udhaar given</string>
+    <string name="summary_received">Money received</string>
+    <string name="summary_outstanding">Outstanding change</string>
+    <string name="summary_avg_days">Average repayment</string>
+    <string name="summary_send">Send this month\'s hisaab</string>
+    <string name="summary_empty_title">Nothing to show yet</string>
+    <string name="summary_empty_body">Add a few entries and your hisaab will appear here.</string>
+
+    <!-- ═══════════════ settings ═══════════════ -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_shop_title">Shop settings</string>
+    <string name="settings_profile_title">Your profile</string>
+    <string name="settings_secure_title">Secure your ledger</string>
+    <string name="settings_secure_body">Add your number so your ledger comes with you to your next phone.</string>
+    <string name="settings_secure_done">Your ledger is secured</string>
+    <string name="settings_group_shop">Shop</string>
+    <string name="settings_group_app">App</string>
+    <string name="settings_group_other">Other</string>
+    <string name="settings_add_shop">+ Add a shop</string>
+    <string name="settings_shop_photos">Shop photos</string>
+    <string name="settings_owner_name">Your name</string>
+    <string name="settings_owner_photo">Your photo</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_analytics">Share anonymous usage data</string>
+    <string name="settings_analytics_body">Helps us find problems and fix them. Never your ledger, your customers or your money.</string>
+    <string name="settings_data_backup">Data and backup</string>
+    <string name="settings_refer">Tell a friend</string>
+    <string name="settings_help">Help and terms</string>
+    <string name="settings_help_url">https://example.com/pocket-ledger/help/</string>
+    <string name="settings_privacy_policy">Privacy policy</string>
+    <string name="settings_privacy_policy_url">https://example.com/pocket-ledger/privacy/</string>
+    <string name="settings_terms">Terms of use</string>
+    <string name="settings_terms_url">https://example.com/pocket-ledger/terms/</string>
+    <string name="settings_version">Version %1$s</string>
+    <string name="settings_delete_account">Close this ledger</string>
+
+    <!-- ═══════════════ photos ═══════════════ -->
+    <string name="photo_owner">Your photo</string>
+    <string name="photo_nameboard">Shop nameboard</string>
+    <string name="photo_inside">Inside the shop</string>
+    <string name="photo_inventory">Stock</string>
+    <string name="photo_add">Add photo</string>
+    <string name="photo_remove_confirm">Remove this photo?</string>
+    <string name="photo_too_large">That photo is too large. Try another one.</string>
+    <plurals name="photo_limit_reached">
+        <item quantity="one">You can add up to %1$d photo here.</item>
+        <item quantity="other">You can add up to %1$d photos here.</item>
+    </plurals>
+    <string name="photo_uploading">Saving photo</string>
+
+    <!-- ═══════════════ data and backup ═══════════════ -->
+    <string name="backup_title">Data and backup</string>
+    <string name="backup_synced">Saved just now</string>
+    <string name="backup_pending">Saving</string>
+    <string name="backup_offline">Waiting for internet</string>
+    <string name="backup_export">Export my ledger</string>
+    <string name="backup_export_body">Send a copy of everything to yourself on WhatsApp.</string>
+    <string name="backup_export_preparing">Preparing your file</string>
+    <!-- Named for what the merchant does with each file, never for its extension: ".xlsx" means
+         nothing to him and "open in Excel" means everything. -->
+    <string name="backup_export_pdf">Export as PDF</string>
+    <string name="backup_export_excel">Export for Excel</string>
+    <string name="backup_export_json">Export as a data file</string>
+    <string name="export_pdf_title">My full ledger</string>
+    <string name="export_phone_ending">Mobile ending %1$s</string>
+    <string name="export_no_entries">No entries yet</string>
+    <!-- The column that qualifies a row. It holds a record status or an opening balance, so it is
+         "Remarks" rather than "Status" — one word covering all three of the things it can say. -->
+    <string name="export_column_remarks">Remarks</string>
+    <string name="export_column_customer">Customer</string>
+    <string name="export_column_phone">Phone</string>
+    <string name="export_status_corrected">Corrected</string>
+    <string name="export_status_removed">Removed</string>
+    <string name="backup_how_stored_title">How your data is stored</string>
+    <string name="backup_how_stored_body">Your ledger is saved on this phone and on our server. We never sell it and we never show ads in it.</string>
+
+    <!-- ═══════════════ phone verification ═══════════════ -->
+    <string name="otp_phone_title">Your mobile number</string>
+    <string name="otp_phone_body">We\'ll send a code to confirm it\'s you. This is how your ledger reaches your next phone.</string>
+    <string name="otp_send">Send code</string>
+    <string name="otp_code_title">Enter the code</string>
+    <string name="otp_code_body">Sent to %1$s</string>
+    <string name="otp_resend">Resend code</string>
+    <plurals name="otp_resend_in">
+        <item quantity="one">Resend in %1$d second</item>
+        <item quantity="other">Resend in %1$d seconds</item>
+    </plurals>
+    <string name="otp_change_number">Change number</string>
+    <string name="otp_verify">Verify</string>  <!--short-->
+    <string name="otp_error_wrong">That code isn\'t right. Check and try again.</string>
+    <string name="otp_error_expired">That code has expired. Ask for a new one.</string>
+    <string name="otp_error_too_many">Too many tries. Wait a few minutes and try again.</string>
+    <string name="otp_verified">Your number is verified</string>
+    <string name="otp_change_title">Change your number</string>
+    <string name="otp_change_body">We\'ll confirm both your old and new number.</string>
+
+    <!-- ═══════════════ restore and device ═══════════════ -->
+    <string name="restore_found_title">A ledger was found on this phone</string>
+    <string name="restore_found_body">%1$s, last used %2$s.</string>
+    <string name="restore_open">Open this ledger</string>
+    <string name="restore_start_fresh">Start a new ledger</string>
+    <string name="restore_signin_title">Sign in to open your ledger</string>
+    <string name="restore_signin_body">This ledger is protected. Enter the number ending %1$s.</string>
+    <string name="restore_active_elsewhere_title">Your ledger is open on another phone</string>
+    <string name="restore_active_elsewhere_body">A ledger can only be open on one phone at a time.</string>
+    <string name="restore_bring_here">Bring it to this phone</string>
+    <string name="restore_conflict_title">You already have a ledger on this number</string>
+    <string name="restore_conflict_body">Which one do you want to keep using? Nothing gets deleted either way.</string>
+    <string name="restore_conflict_keep_this">Keep this phone\'s ledger</string>
+    <string name="restore_conflict_keep_old">Open my older ledger</string>
+    <!--
+      SPEC.md §5's four summary fields, in order: %1$s shop name, %2$s customer count
+      (already pluralised through plural_customers), %3$s receivable, %4$s last-used date.
+      Translators may reorder the placeholders freely — that is what they are for — but all
+      four must appear. The merchant is choosing between two khatas and these are the only
+      things that tell them apart.
+    -->
+    <string name="restore_conflict_this_summary">On this phone: %1$s, %2$s, %3$s to get, last used %4$s.</string>
+    <string name="restore_conflict_old_summary">Your older ledger: %1$s, %2$s, %3$s to get, last used %4$s.</string>
+    <string name="restore_too_many_title">Too many switches</string>
+    <string name="restore_too_many_body">Wait a few minutes, then choose which phone to use.</string>
+    <string name="restore_restoring">Getting your ledger</string>
+
+    <!-- ═══════════════ referral ═══════════════ -->
+    <string name="refer_title">Tell a friend</string>
+    <string name="refer_body">Know another shopkeeper who keeps a paper ledger? Send them the app.</string>
+    <string name="refer_your_code">Your code</string>
+    <string name="refer_share">Share</string>  <!--short-->
+    <string name="refer_share_message">I keep my shop\'s ledger on Pocket Ledger. It\'s free and needs no signup. %1$s</string>
+    <string name="refer_via_whatsapp">WhatsApp</string>  <!--short-->
+    <string name="refer_copy">Copy</string>  <!--short-->
+    <string name="refer_more">More</string>  <!--short-->
+    <string name="refer_link_copied">Link copied</string>
+    <string name="refer_how_title">How it works</string>
+    <string name="refer_how_1">Send the link to another shopkeeper. Your code is inside it.</string>
+    <string name="refer_how_2">He installs Pocket Ledger and starts his own ledger. It is free and needs no signup.</string>
+    <string name="refer_how_3">Anyone who joins through your link is counted here.</string>
+    <plurals name="refer_installs">
+        <item quantity="one">%1$d shopkeeper joined through you</item>
+        <item quantity="other">%1$d shopkeepers joined through you</item>
+    </plurals>
+
+    <!-- ═══════════════ statement sharing ═══════════════ -->
+    <string name="statement_customer_title">%1$s — statement</string>
+    <string name="statement_shop_title">%1$s — %2$s summary</string>
+    <string name="statement_preparing">Preparing the statement</string>
+    <string name="statement_note">Note</string>
+    <string name="statement_whatsapp_message">Hisaab from %1$s. You have to pay %2$s.</string>
+    <string name="statement_whatsapp_message_payable">Hisaab from %1$s. I have to pay you %2$s.</string>
+    <string name="statement_whatsapp_message_settled">Hisaab from %1$s. Your account is fully settled.</string>
+    <string name="statement_no_whatsapp">WhatsApp isn\'t installed on this phone.</string>
+
+    <!-- ═══════════════ reviewing a file before sending it ═══════════════ -->
+    <string name="preview_title">Check before sending</string>
+    <string name="preview_share">Send</string>
+    <string name="preview_unavailable">This file isn\'t ready any more. Go back and make it again.</string>
+    <string name="cd_pdf_page">Page %1$d</string>
+
+    <!-- ═══════════════ closing a khata ═══════════════ -->
+    <string name="closure_title">Close this ledger</string>
+    <string name="closure_body">We\'ll sign you out on this phone and send your request to us. Your records stay safe with us while we review it.</string>
+    <string name="closure_reason_prompt">Why are you closing it?</string>
+    <string name="closure_reason_not_using">I don\'t use it any more</string>
+    <string name="closure_reason_using_another_app">I use another app</string>
+    <string name="closure_reason_business_closed">My business has closed</string>
+    <string name="closure_reason_privacy_concern">I don\'t want my data stored</string>
+    <string name="closure_reason_other">Something else</string>
+    <string name="closure_note_hint">Anything else you want to tell us? (optional)</string>
+    <string name="closure_submit">Send request</string>
+    <string name="closure_done">We\'ve received your request.</string>
+    <string name="closure_error">Could not send your request. Please try again.</string>
+    <string name="delete_account_export_first">Export a copy first</string>
+
+    <!-- ═══════════════ version gate ═══════════════ -->
+    <string name="update_required_title">Update to keep going</string>
+    <string name="update_required_body">This version of Pocket Ledger is out of date. Update to keep your ledger safe.</string>
+    <string name="update_required_cta">Update now</string>
+    <string name="update_available_title">A new version is ready</string>
+    <string name="update_available_body">Update for the latest fixes.</string>
+    <string name="update_later">Later</string>  <!--short-->
+
+    <!-- ═══════════════ errors ═══════════════ -->
+    <string name="error_no_internet">No internet. Your entries are saved on this phone and will sync when you\'re back online.</string>
+    <string name="error_server">Something went wrong at our end. Try again in a moment.</string>
+    <string name="error_generic">That didn\'t work. Try again.</string>
+    <string name="error_amount_invalid">Enter a valid amount</string>
+    <string name="error_phone_invalid">Enter a 10-digit mobile number</string>
+    <string name="error_phone_in_use">This number is already used for another ledger.</string>
+    <string name="error_phone_not_found">No ledger on this number. Check it and try again.</string>
+
+    <!-- ═══════════════ plurals ═══════════════ -->
+    <plurals name="plural_customers">
+        <item quantity="one">%1$d customer</item>
+        <item quantity="other">%1$d customers</item>
+    </plurals>
+    <plurals name="plural_days">
+        <item quantity="one">%1$d day</item>
+        <item quantity="other">%1$d days</item>
+    </plurals>
+
+    <!-- ═══════════════ relative dates ═══════════════ -->
+    <plurals name="date_days_ago">
+        <item quantity="one">%1$d day ago</item>
+        <item quantity="other">%1$d days ago</item>
+    </plurals>
+    <plurals name="date_weeks_ago">
+        <item quantity="one">%1$d week ago</item>
+        <item quantity="other">%1$d weeks ago</item>
+    </plurals>
+
+    <!-- ═══════════════ accessibility ═══════════════ -->
+    <string name="cd_settings">Open settings</string>
+    <string name="cd_profile">Open your profile</string>
+    <string name="cd_search">Search customers</string>
+    <string name="cd_sort">Change how customers are sorted</string>
+    <string name="cd_back">Go back</string>
+    <string name="cd_more_options">More options</string>
+    <string name="cd_switch_shop">Switch shop</string>
+    <string name="cd_sync_status">Sync status</string>
+    <string name="cd_customer_avatar">Customer</string>
+    <string name="cd_voice_input">Speak a note</string>
+    <string name="cd_pick_contact">Pick from contacts</string>
+    <string name="cd_delete_digit">Delete last digit</string>
+    <string name="cd_otp_code">6-digit code</string>
+    <string name="cd_owner_avatar">Your photo</string>
+
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The transparent wordmark is shared with the splash and tinted here so launcher colours remain
+     platform resources sourced from the brand palette. Its source padding is the adaptive safe zone. -->
+<bitmap xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="fill"
+    android:src="@drawable/splash_wordmark"
+    android:tint="@color/brand_amber_500" />

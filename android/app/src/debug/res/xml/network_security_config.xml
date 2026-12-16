@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Debug build type only. SPEC.md §16 puts the local API on http://10.0.2.2:8000/v1, and
+  cleartext is blocked by platform default from API 28. This opens exactly the three hosts
+  an emulator uses to reach a developer's machine and nothing else — staging and release
+  are https and carry no config, so they keep the platform default.
+-->
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <!-- The host machine, as seen from the Android emulator. -->
+        <domain includeSubdomains="false">10.0.2.2</domain>
+        <domain includeSubdomains="false">localhost</domain>
+        <domain includeSubdomains="false">127.0.0.1</domain>
+    </domain-config>
+</network-security-config>

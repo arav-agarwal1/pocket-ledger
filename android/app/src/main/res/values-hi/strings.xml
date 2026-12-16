@@ -1,0 +1,378 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Pocket Ledger — v1 Hindi translation draft.
+
+  Register: spoken North Indian shopkeeper Hindi. Everyday ledger words such as उधार, हिसाब,
+  खाता, बकाया and लेन-देन are preferred over formal banking terminology. Product's required
+  native-speaker review remains a launch sign-off; mechanical parity and rendering checks do not
+  replace that human review.
+
+  Numerals and placeholders stay exactly as in the canonical English resource.
+-->
+<resources>
+
+    <!-- ═══════════════ app + common ═══════════════ -->
+    <string name="app_name">Pocket Ledger</string>
+    <string name="common_save">सहेजें</string>
+    <string name="common_cancel">रद्द करें</string>
+    <string name="common_done">हो गया</string>
+    <string name="common_back">वापस</string>
+    <string name="common_skip">अभी छोड़ें</string>
+    <string name="common_edit">बदलें</string>
+    <string name="common_delete">मिटाएँ</string>
+    <string name="common_close">बंद करें</string>
+    <string name="common_today">आज</string>
+    <string name="common_yesterday">कल</string>
+    <string name="common_remove">हटाएँ</string>
+    <string name="common_loading">खुल रहा है</string>
+
+    <!-- ═══════════════ onboarding ═══════════════ -->
+    <string name="onboarding_1_title">उधार लिखें, हिसाब संभालें</string>
+    <string name="onboarding_1_body">किसने कितना लिया और कब पैसे लौटाए। सब एक ही जगह।</string>
+    <string name="onboarding_2_title">जानें, कितना पैसा लेना है</string>
+    <string name="onboarding_2_body">हर ग्राहक का हिसाब एक नज़र में देखें, साथ में हफ्ते या महीने का कुल हिसाब।</string>
+    <string name="onboarding_3_title">WhatsApp पर हिसाब भेजें</string>
+    <string name="onboarding_3_body">किसी भी ग्राहक को साफ़ हिसाब भेजें। किसे कितना देना है, इस पर बहस नहीं।</string>
+    <string name="onboarding_no_permissions">किसी अनुमति की ज़रूरत नहीं</string>
+    <string name="onboarding_get_started">शुरू करें</string>
+    <string name="onboarding_have_account">पहले से खाता है? अपने नंबर से साइन इन करें</string>
+    <string name="onboarding_consent">आगे बढ़कर आप हमारी शर्तों और प्राइवेसी पॉलिसी से सहमत होते हैं।</string>
+
+    <string name="tips_step_counter">%2$d में से %1$d</string>  <!--short-->
+    <string name="tips_skip">छोड़ें</string>  <!--short-->
+    <string name="tips_next">आगे</string>  <!--short-->
+    <string name="tips_done">समझ गया</string>  <!--short-->
+    <string name="tips_shop_title">आपकी दुकान</string>
+    <string name="tips_shop_body">दुकान बदलने या नई दुकान जोड़ने के लिए नाम पर टैप करें।</string>
+    <string name="tips_search_title">किसी को भी तुरंत खोजें</string>
+    <string name="tips_search_body">नाम से या नंबर के आखिरी अंकों से खोजें।</string>
+    <string name="tips_add_customer_title">ग्राहक जोड़ें</string>
+    <string name="tips_add_customer_body">यहीं से शुरू करें। नाम जोड़ें, फिर उधार दर्ज करें।</string>
+    <string name="tips_summary_title">आपका हिसाब</string>
+    <string name="tips_summary_body">आज, इस हफ्ते और इस महीने का जोड़।</string>
+    <string name="tips_profile_title">आपकी सेटिंग</string>
+    <string name="tips_profile_body">आपका नाम, भाषा, बैकअप और खाते की सेटिंग यहाँ हैं।</string>
+
+    <!-- ═══════════════ language ═══════════════ -->
+    <string name="language_english">English</string>
+    <string name="language_hindi">हिंदी</string>
+
+    <!-- ═══════════════ shop setup ═══════════════ -->
+    <string name="shop_setup_title">दुकान का नाम</string>
+    <string name="shop_setup_subtitle">यह आपके भेजे हुए हिसाब में दिखेगा</string>
+    <string name="shop_setup_name_hint">शर्मा किराना स्टोर</string>
+    <string name="shop_setup_city_hint">शहर (ज़रूरी नहीं)</string>
+    <string name="shop_setup_privacy">आपका खाता इस फ़ोन और हमारे सर्वर पर सुरक्षित रहता है। इसे सिर्फ़ आप देख सकते हैं।</string>
+    <string name="shop_setup_cta">मेरा खाता खोलें</string>
+    <string name="shop_setup_error_empty">आगे बढ़ने के लिए दुकान का नाम लिखें</string>
+    <string name="shop_add_title">दुकान जोड़ें</string>
+    <string name="shop_edit_title">दुकान की जानकारी बदलें</string>
+    <string name="shop_switch_title">दुकान चुनें</string>
+    <string name="shop_active_label">चुनी हुई दुकान</string>
+
+    <!-- ═══════════════ home / khata ═══════════════ -->
+    <string name="home_receivable">लेने हैं</string>
+    <string name="home_payable">देने हैं</string>
+    <string name="home_search_hint">नाम या नंबर से खोजें</string>
+    <string name="home_add_customer">+ नया ग्राहक</string>
+    <string name="home_settled">हिसाब बराबर</string>
+    <string name="home_empty_title">अपना पहला खाता शुरू करें</string>
+    <string name="home_empty_body">जिसे उधार दिया है, उसका नाम जोड़ें।</string>
+    <string name="home_search_empty_title">कोई ग्राहक नहीं मिला</string>
+    <string name="home_search_empty_body">नाम या नंबर देखें, या नया ग्राहक जोड़ें।</string>
+    <string name="home_sort_label">क्रम</string>  <!--short-->
+    <string name="home_sort_title">ग्राहकों का क्रम चुनें</string>
+    <string name="home_sort_outstanding">बकाया रकम</string>  <!--short-->
+    <string name="home_sort_name">नाम (अ–ज्ञ)</string>  <!--short-->
+    <string name="home_sort_recent_activity">नया लेन-देन</string>  <!--short-->
+    <string name="home_sort_oldest_activity">पुराना लेन-देन</string>  <!--short-->
+    <string name="home_sort_newest">हाल में जोड़े गए</string>  <!--short-->
+    <string name="nav_khata">खाता</string>
+    <string name="nav_summary">हिसाब</string>
+    <string name="nav_settings">सेटिंग्स</string>
+
+    <!-- ═══════════════ customer ═══════════════ -->
+    <string name="customer_new_title">नया ग्राहक</string>
+    <string name="customer_edit_title">ग्राहक की जानकारी बदलें</string>
+    <string name="customer_name_hint">नाम</string>
+    <string name="customer_phone_hint">फ़ोन नंबर (ज़रूरी नहीं)</string>
+    <string name="customer_pick_no_permission">हम सिर्फ़ वही कॉन्टैक्ट देखते हैं जिसे आप चुनते हैं</string>
+    <string name="customer_opening_balance">शुरुआती बकाया</string>
+    <string name="customer_opening_balance_help">कागज़ की बही से ला रहे हैं? जितना पैसा पहले से लेना है, वह लिखें।</string>
+    <string name="customer_opening_balance_date">इस तारीख को</string>
+    <string name="customer_add_phone">+ नंबर जोड़ें</string>
+    <string name="customer_you_get">आपको मिलेंगे</string>
+    <string name="customer_you_give">आपको देने हैं</string>
+    <string name="customer_all_settled">पूरा हिसाब बराबर</string>
+    <string name="customer_avg_days">पैसे लौटने का औसत समय</string>
+    <string name="customer_send_statement">हिसाब भेजें</string>
+    <string name="customer_add_entry">+ एंट्री</string>
+    <string name="customer_no_entries_title">अभी कोई एंट्री नहीं</string>
+    <string name="customer_no_entries_body">इस ग्राहक का पहला उधार या भुगतान जोड़ें।</string>
+    <string name="customer_error_name_empty">नाम लिखें</string>
+    <string name="customer_delete_confirm">%1$s को अपने खाते से हटाएँ? एंट्रियाँ सुरक्षित रहेंगी और आप उन्हें देख पाएँगे।</string>
+    <string name="customer_delete_has_balance">%1$s के खाते में अभी %2$s बाकी हैं। फिर भी हटाएँ?</string>
+    <string name="customer_deleted_history">हटाए गए ग्राहक</string>
+    <string name="customer_deleted_label">हटाया गया ग्राहक</string>
+    <string name="customer_duplicate_name_title">यह नाम आपके खाते में पहले से है</string>
+    <string name="customer_duplicate_name_body">%1$s इस दुकान में पहले से ग्राहक हैं। उन्हें खोलें, या इसे अलग ग्राहक के रूप में सहेजें।</string>
+    <string name="customer_duplicate_phone_title">यह नंबर आपके खाते में पहले से है</string>
+    <string name="customer_duplicate_phone_body">%1$s के पास पहले से %2$s है। एक नंबर एक ही ग्राहक का होता है, इसलिए दूसरा नंबर डालें या उन्हें खोलें।</string>
+    <string name="customer_duplicate_open">%1$s को खोलें</string>
+    <string name="customer_duplicate_save_anyway">फिर भी सहेजें</string>
+
+    <!-- ═══════════════ add phone sheet ═══════════════ -->
+    <string name="add_phone_title">नंबर जोड़ें</string>
+    <string name="add_phone_body">नंबर जोड़कर WhatsApp पर सीधे याद दिला सकते हैं।</string>
+    <string name="add_phone_country_code">+91</string>
+    <string name="add_phone_hint">98765 43210</string>
+    <string name="add_phone_error_invalid">10 अंकों का मोबाइल नंबर लिखें</string>
+
+    <!-- ═══════════════ entry ═══════════════ -->
+    <string name="entry_new_title">नई एंट्री</string>
+    <string name="entry_edit_title">एंट्री बदलें</string>
+    <string name="entry_gave">दिया</string>
+    <string name="entry_got">मिला</string>
+    <string name="entry_gave_full">आपने उधार दिया</string>
+    <string name="entry_got_full">आपको पैसे मिले</string>
+    <string name="entry_amount_hint">0</string>
+    <string name="entry_date">तारीख</string>
+    <string name="entry_note_hint">नोट (ज़रूरी नहीं)</string>
+    <string name="entry_save">एंट्री सहेजें</string>
+    <string name="entry_error_zero">रकम लिखें</string>
+    <string name="entry_error_future_date">आगे की तारीख की एंट्री नहीं जोड़ सकते</string>
+    <string name="entry_opening_label">शुरुआती बकाया</string>
+    <string name="entry_deleted_label">हटाई गई</string>
+    <string name="entry_edited_label">बदली गई</string>
+    <string name="entry_view_history">बदलाव का इतिहास देखें</string>
+    <string name="entry_history_title">बदलाव का इतिहास</string>
+    <string name="entry_history_current">मौजूदा जानकारी</string>
+    <string name="entry_history_previous">पिछली जानकारी</string>
+    <string name="entry_delete_confirm">इस एंट्री को हटाएँ? यह खाते में हटाई हुई दिखती रहेगी।</string>
+    <string name="entry_reverse">इसकी उलटी एंट्री बनाएँ</string>
+    <string name="entry_reverse_confirm">इसे रद्द करने के लिए उलटी एंट्री जोड़ें?</string>
+    <string name="entry_show_removed">हटाई गई एंट्रियाँ दिखाएँ</string>
+    <string name="entry_hide_removed">हटाई गई एंट्रियाँ छिपाएँ</string>
+    <string name="entry_clock_warning">आपके फ़ोन की तारीख गलत लग रही है। और एंट्री जोड़ने से पहले जाँच लें।</string>
+
+    <!-- ═══════════════ summary ═══════════════ -->
+    <string name="summary_title">हिसाब</string>
+    <string name="summary_today">आज</string>
+    <string name="summary_week">इस हफ्ते</string>
+    <string name="summary_month">इस महीने</string>
+    <string name="summary_given">दिया उधार</string>
+    <string name="summary_received">मिले पैसे</string>
+    <string name="summary_outstanding">बकाया में बदलाव</string>
+    <string name="summary_avg_days">पैसे लौटने का औसत समय</string>
+    <string name="summary_send">इस महीने का हिसाब भेजें</string>
+    <string name="summary_empty_title">अभी दिखाने के लिए कुछ नहीं</string>
+    <string name="summary_empty_body">कुछ एंट्रियाँ जोड़ें, आपका हिसाब यहाँ दिखेगा।</string>
+
+    <!-- ═══════════════ settings ═══════════════ -->
+    <string name="settings_title">सेटिंग्स</string>
+    <string name="settings_shop_title">दुकान की सेटिंग्स</string>
+    <string name="settings_profile_title">आपकी प्रोफ़ाइल</string>
+    <string name="settings_secure_title">अपना खाता सुरक्षित करें</string>
+    <string name="settings_secure_body">अपना नंबर जोड़ें, ताकि नए फ़ोन पर भी आपका खाता मिल जाए।</string>
+    <string name="settings_secure_done">आपका खाता सुरक्षित है</string>
+    <string name="settings_group_shop">दुकान</string>
+    <string name="settings_group_app">ऐप</string>
+    <string name="settings_group_other">बाकी</string>
+    <string name="settings_add_shop">+ दुकान जोड़ें</string>
+    <string name="settings_shop_photos">दुकान की फ़ोटो</string>
+    <string name="settings_owner_name">आपका नाम</string>
+    <string name="settings_owner_photo">आपकी फ़ोटो</string>
+    <string name="settings_language">भाषा</string>
+    <string name="settings_analytics">ऐप के इस्तेमाल की गुमनाम जानकारी भेजें</string>
+    <string name="settings_analytics_body">इससे हमें दिक्कतें ढूँढने और ठीक करने में मदद मिलती है। आपका खाता, ग्राहक या पैसे कभी नहीं।</string>
+    <string name="settings_data_backup">डेटा और बैकअप</string>
+    <string name="settings_refer">दोस्त को बताएँ</string>
+    <string name="settings_help">मदद और शर्तें</string>
+    <string name="settings_help_url">https://example.com/pocket-ledger/help/</string>
+    <string name="settings_privacy_policy">प्राइवेसी पॉलिसी</string>
+    <string name="settings_privacy_policy_url">https://example.com/pocket-ledger/privacy/</string>
+    <string name="settings_terms">इस्तेमाल की शर्तें</string>
+    <string name="settings_terms_url">https://example.com/pocket-ledger/terms/</string>
+    <string name="settings_version">वर्ज़न %1$s</string>
+    <string name="settings_delete_account">यह खाता बंद करें</string>
+
+    <!-- ═══════════════ photos ═══════════════ -->
+    <string name="photo_owner">आपकी फ़ोटो</string>
+    <string name="photo_nameboard">दुकान का बोर्ड</string>
+    <string name="photo_inside">दुकान के अंदर</string>
+    <string name="photo_inventory">सामान</string>
+    <string name="photo_add">फ़ोटो जोड़ें</string>
+    <string name="photo_remove_confirm">यह फ़ोटो हटाएँ?</string>
+    <string name="photo_too_large">यह फ़ोटो बहुत बड़ी है। दूसरी फ़ोटो चुनें।</string>
+    <plurals name="photo_limit_reached">
+        <item quantity="one">यहाँ %1$d फ़ोटो तक जोड़ सकते हैं।</item>
+        <item quantity="other">यहाँ %1$d फ़ोटो तक जोड़ सकते हैं।</item>
+    </plurals>
+    <string name="photo_uploading">फ़ोटो सहेजी जा रही है</string>
+
+    <!-- ═══════════════ data and backup ═══════════════ -->
+    <string name="backup_title">डेटा और बैकअप</string>
+    <string name="backup_synced">अभी सहेजा गया</string>
+    <string name="backup_pending">सहेजा जा रहा है</string>
+    <string name="backup_offline">इंटरनेट का इंतज़ार</string>
+    <string name="backup_export">मेरा खाता एक्सपोर्ट करें</string>
+    <string name="backup_export_body">हर चीज़ की एक कॉपी WhatsApp पर खुद को भेजें।</string>
+    <string name="backup_export_preparing">आपकी फ़ाइल तैयार हो रही है</string>
+    <string name="backup_export_pdf">PDF में एक्सपोर्ट करें</string>
+    <string name="backup_export_excel">Excel के लिए एक्सपोर्ट करें</string>
+    <string name="backup_export_json">डेटा फ़ाइल में एक्सपोर्ट करें</string>
+    <string name="export_pdf_title">मेरा पूरा खाता</string>
+    <string name="export_phone_ending">मोबाइल %1$s पर खत्म</string>
+    <string name="export_no_entries">अभी कोई एंट्री नहीं</string>
+    <string name="export_column_remarks">टिप्पणी</string>
+    <string name="export_column_customer">ग्राहक</string>
+    <string name="export_column_phone">फ़ोन</string>
+    <string name="export_status_corrected">सुधारा गया</string>
+    <string name="export_status_removed">हटाया गया</string>
+    <string name="backup_how_stored_title">आपका डेटा कैसे रखा जाता है</string>
+    <string name="backup_how_stored_body">आपका खाता इस फ़ोन और हमारे सर्वर पर सुरक्षित रहता है। हम इसे कभी बेचते नहीं और इसमें कभी विज्ञापन नहीं दिखाते।</string>
+
+    <!-- ═══════════════ phone verification ═══════════════ -->
+    <string name="otp_phone_title">आपका मोबाइल नंबर</string>
+    <string name="otp_phone_body">आपकी पहचान पक्की करने के लिए कोड भेजेंगे। इसी नंबर से नए फ़ोन पर आपका खाता मिलेगा।</string>
+    <string name="otp_send">कोड भेजें</string>
+    <string name="otp_code_title">कोड लिखें</string>
+    <string name="otp_code_body">%1$s पर भेजा गया</string>
+    <string name="otp_resend">कोड फिर भेजें</string>
+    <plurals name="otp_resend_in">
+        <item quantity="one">%1$d सेकंड में फिर भेजें</item>
+        <item quantity="other">%1$d सेकंड में फिर भेजें</item>
+    </plurals>
+    <string name="otp_change_number">नंबर बदलें</string>
+    <string name="otp_verify">पुष्टि करें</string>
+    <string name="otp_error_wrong">यह कोड सही नहीं है। जाँचकर फिर कोशिश करें।</string>
+    <string name="otp_error_expired">इस कोड का समय खत्म हो गया है। नया कोड मँगाएँ।</string>
+    <string name="otp_error_too_many">बहुत बार कोशिश हो चुकी है। कुछ मिनट रुककर फिर कोशिश करें।</string>
+    <string name="otp_verified">आपका नंबर पक्का हो गया है</string>
+    <string name="otp_change_title">अपना नंबर बदलें</string>
+    <string name="otp_change_body">हम आपके पुराने और नए, दोनों नंबरों की पुष्टि करेंगे।</string>
+
+    <!-- ═══════════════ restore and device ═══════════════ -->
+    <string name="restore_found_title">इस फ़ोन पर एक खाता मिला</string>
+    <string name="restore_found_body">%1$s, पिछली बार %2$s को इस्तेमाल हुआ।</string>
+    <string name="restore_open">यह खाता खोलें</string>
+    <string name="restore_start_fresh">नया खाता शुरू करें</string>
+    <string name="restore_signin_title">अपना खाता खोलने के लिए साइन इन करें</string>
+    <string name="restore_signin_body">यह खाता सुरक्षित है। %1$s पर खत्म होने वाला नंबर लिखें।</string>
+    <string name="restore_active_elsewhere_title">आपका खाता दूसरे फ़ोन पर खुला है</string>
+    <string name="restore_active_elsewhere_body">एक समय में खाता सिर्फ़ एक फ़ोन पर खुल सकता है।</string>
+    <string name="restore_bring_here">इसे इस फ़ोन पर लाएँ</string>
+    <string name="restore_conflict_title">इस नंबर पर पहले से एक खाता है</string>
+    <string name="restore_conflict_body">आप किस खाते को इस्तेमाल करना चाहते हैं? किसी भी खाते का डेटा नहीं मिटेगा।</string>
+    <string name="restore_conflict_keep_this">इस फ़ोन का खाता रखें</string>
+    <string name="restore_conflict_keep_old">मेरा पुराना खाता खोलें</string>
+    <string name="restore_conflict_this_summary">इस फ़ोन पर: %1$s, %2$s, %3$s लेने हैं, पिछली बार %4$s को इस्तेमाल हुआ।</string>
+    <string name="restore_conflict_old_summary">आपका पुराना खाता: %1$s, %2$s, %3$s लेने हैं, पिछली बार %4$s को इस्तेमाल हुआ।</string>
+    <string name="restore_too_many_title">बहुत बार फ़ोन बदला गया</string>
+    <string name="restore_too_many_body">कुछ मिनट रुकें, फिर चुनें कि कौन-सा फ़ोन इस्तेमाल करना है।</string>
+    <string name="restore_restoring">आपका खाता लाया जा रहा है</string>
+
+    <!-- ═══════════════ referral ═══════════════ -->
+    <string name="refer_title">दोस्त को बताएँ</string>
+    <string name="refer_body">क्या किसी और दुकानदार को जानते हैं जो कागज़ का खाता रखता है? उन्हें यह ऐप भेजें।</string>
+    <string name="refer_your_code">आपका कोड</string>
+    <string name="refer_share">भेजें</string>
+    <string name="refer_share_message">मैं अपनी दुकान का खाता Pocket Ledger पर रखता हूँ। यह मुफ़्त है और साइन अप की ज़रूरत नहीं। %1$s</string>
+    <string name="refer_via_whatsapp">WhatsApp</string>
+    <string name="refer_copy">कॉपी</string>
+    <string name="refer_more">और</string>
+    <string name="refer_link_copied">लिंक कॉपी हो गया</string>
+    <string name="refer_how_title">यह कैसे काम करता है</string>
+    <string name="refer_how_1">किसी और दुकानदार को लिंक भेजें। आपका कोड उसी में है।</string>
+    <string name="refer_how_2">वह Pocket Ledger इंस्टॉल करके अपना खाता शुरू करता है। यह मुफ़्त है और साइन अप की ज़रूरत नहीं।</string>
+    <string name="refer_how_3">आपके लिंक से जुड़ने वाला हर दुकानदार यहाँ गिना जाता है।</string>
+    <plurals name="refer_installs">
+        <item quantity="one">आपके ज़रिए %1$d दुकानदार जुड़ा</item>
+        <item quantity="other">आपके ज़रिए %1$d दुकानदार जुड़े</item>
+    </plurals>
+
+    <!-- ═══════════════ statement sharing ═══════════════ -->
+    <string name="statement_customer_title">%1$s — हिसाब</string>
+    <string name="statement_shop_title">%1$s — %2$s का हिसाब</string>
+    <string name="statement_preparing">हिसाब तैयार हो रहा है</string>
+    <string name="statement_note">नोट</string>
+    <string name="statement_whatsapp_message">%1$s का हिसाब। आपको %2$s देने हैं।</string>
+    <string name="statement_whatsapp_message_payable">%1$s का हिसाब। मुझे आपको %2$s देने हैं।</string>
+    <string name="statement_whatsapp_message_settled">%1$s का हिसाब। आपका पूरा हिसाब बराबर है।</string>
+    <string name="statement_no_whatsapp">WhatsApp इस फ़ोन पर इंस्टॉल नहीं है।</string>
+
+    <!-- ═══════════════ भेजने से पहले फ़ाइल देखना ═══════════════ -->
+    <string name="preview_title">भेजने से पहले देख लें</string>
+    <string name="preview_share">भेजें</string>
+    <string name="preview_unavailable">यह फ़ाइल अब तैयार नहीं है। वापस जाकर दोबारा बनाएँ।</string>
+    <string name="cd_pdf_page">पेज %1$d</string>
+
+    <!-- ═══════════════ closing a khata ═══════════════ -->
+    <string name="closure_title">यह खाता बंद करें</string>
+    <string name="closure_body">हम इस फ़ोन से आपको साइन आउट कर देंगे और आपका अनुरोध हमें भेज देंगे। जब तक हम इसे देखते हैं, आपका रिकॉर्ड हमारे पास सुरक्षित रहेगा।</string>
+    <string name="closure_reason_prompt">आप इसे क्यों बंद कर रहे हैं?</string>
+    <string name="closure_reason_not_using">मैं अब इसका इस्तेमाल नहीं करता</string>
+    <string name="closure_reason_using_another_app">मैं दूसरा ऐप इस्तेमाल करता हूँ</string>
+    <string name="closure_reason_business_closed">मेरा कारोबार बंद हो गया है</string>
+    <string name="closure_reason_privacy_concern">मैं नहीं चाहता कि मेरा डेटा रखा जाए</string>
+    <string name="closure_reason_other">कुछ और</string>
+    <string name="closure_note_hint">कुछ और बताना चाहते हैं? (वैकल्पिक)</string>
+    <string name="closure_submit">अनुरोध भेजें</string>
+    <string name="closure_done">हमें आपका अनुरोध मिल गया है।</string>
+    <string name="closure_error">अनुरोध नहीं भेजा जा सका। कृपया दोबारा कोशिश करें।</string>
+    <string name="delete_account_export_first">पहले एक कॉपी एक्सपोर्ट करें</string>
+
+    <!-- ═══════════════ version gate ═══════════════ -->
+    <string name="update_required_title">आगे बढ़ने के लिए अपडेट करें</string>
+    <string name="update_required_body">Pocket Ledger का यह वर्ज़न पुराना है। अपना खाता सुरक्षित रखने के लिए अपडेट करें।</string>
+    <string name="update_required_cta">अभी अपडेट करें</string>
+    <string name="update_available_title">नया वर्ज़न तैयार है</string>
+    <string name="update_available_body">नए सुधार पाने के लिए अपडेट करें।</string>
+    <string name="update_later">बाद में</string>
+
+    <!-- ═══════════════ errors ═══════════════ -->
+    <string name="error_no_internet">इंटरनेट नहीं है। आपकी एंट्रियाँ इस फ़ोन पर सुरक्षित हैं और इंटरनेट आने पर सिंक हो जाएँगी।</string>
+    <string name="error_server">हमारी तरफ़ कुछ गड़बड़ हुई। थोड़ी देर में फिर कोशिश करें।</string>
+    <string name="error_generic">यह नहीं हुआ। फिर कोशिश करें।</string>
+    <string name="error_amount_invalid">सही रकम लिखें</string>
+    <string name="error_phone_invalid">10 अंकों का मोबाइल नंबर लिखें</string>
+    <string name="error_phone_in_use">यह नंबर किसी दूसरे खाते में इस्तेमाल हो रहा है।</string>
+    <string name="error_phone_not_found">इस नंबर पर कोई खाता नहीं मिला। नंबर जाँचकर फिर कोशिश करें।</string>
+
+    <!-- ═══════════════ plurals ═══════════════ -->
+    <plurals name="plural_customers">
+        <item quantity="one">%1$d ग्राहक</item>
+        <item quantity="other">%1$d ग्राहक</item>
+    </plurals>
+    <plurals name="plural_days">
+        <item quantity="one">%1$d दिन</item>
+        <item quantity="other">%1$d दिन</item>
+    </plurals>
+
+    <!-- ═══════════════ relative dates ═══════════════ -->
+    <plurals name="date_days_ago">
+        <item quantity="one">%1$d दिन पहले</item>
+        <item quantity="other">%1$d दिन पहले</item>
+    </plurals>
+    <plurals name="date_weeks_ago">
+        <item quantity="one">%1$d हफ्ते पहले</item>
+        <item quantity="other">%1$d हफ्ते पहले</item>
+    </plurals>
+
+    <!-- ═══════════════ accessibility ═══════════════ -->
+    <string name="cd_settings">सेटिंग्स खोलें</string>
+    <string name="cd_profile">अपनी प्रोफ़ाइल खोलें</string>
+    <string name="cd_search">ग्राहक खोजें</string>
+    <string name="cd_sort">ग्राहकों का क्रम बदलें</string>
+    <string name="cd_back">वापस जाएँ</string>
+    <string name="cd_more_options">और विकल्प</string>
+    <string name="cd_switch_shop">दुकान चुनें</string>
+    <string name="cd_sync_status">सिंक की स्थिति</string>
+    <string name="cd_customer_avatar">ग्राहक</string>
+    <string name="cd_voice_input">नोट बोलें</string>
+    <string name="cd_pick_contact">कॉन्टैक्ट से चुनें</string>
+    <string name="cd_delete_digit">आखिरी अंक मिटाएँ</string>
+    <string name="cd_otp_code">6 अंकों का कोड</string>
+    <string name="cd_owner_avatar">आपकी फ़ोटो</string>
+
+</resources>

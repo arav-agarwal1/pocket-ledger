@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Zero runtime permissions. Contacts, photos, camera and speech all go through
+         ActivityResultContracts, which return only what the user picked. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- §11 attribution. Normal permission, never shown at runtime. Android returns zeros when
+         the user opts out; the gateway stores that as null. -->
+    <uses-permission android:name="com.google.android.gms.permission.AD_ID" />
+
+    <!-- Android 11 hid the installed-package list. SPEC.md §8.2 needs to know whether WhatsApp is
+         there, so the statement goes straight to it or falls back to the chooser with
+         `statement_no_whatsapp`. A <queries> element is not a permission and asks the merchant
+         nothing — invariant 6 holds. -->
+    <queries>
+        <package android:name="com.whatsapp" />
+        <!-- §9's camera capture, through ActivityResultContracts.TakePicture. Declared so the
+             capture button can hide itself where no camera app exists rather than throwing. -->
+        <intent>
+            <action android:name="android.media.action.IMAGE_CAPTURE" />
+        </intent>
+        <!-- §9's other half. `PickOrCaptureImage` builds one system chooser out of the gallery
+             and the camera, and building it means resolving both sides first. -->
+        <intent>
+            <action android:name="android.intent.action.GET_CONTENT" />
+            <data android:mimeType="image/*" />
+        </intent>
+        <!-- Custom Tabs, for the settings policy rows. Android 11 hid the browser list too, and
+             a Custom Tab that cannot see a browser silently becomes an external one. -->
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <data android:scheme="https" />
+        </intent>
+    </queries>
+
+    <application
+        android:name=".PocketLedgerApplication"
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:localeConfig="@xml/locales_config"
+        android:roundIcon="@mipmap/ic_launcher"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.PocketLedger"
+        tools:targetApi="33">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:theme="@style/Theme.PocketLedger.Starting"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- §8.1: statements are *"shared through `FileProvider`"*. The authority carries
+             ${applicationId}, so debug, staging and release each get their own and the three can
+             sit on one handset (§16) without colliding. -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+    </application>
+
+</manifest>

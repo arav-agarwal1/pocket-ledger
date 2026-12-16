@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Only the tokens the platform itself needs (window, launcher). Compose reads
+     its colours from ui/theme/Color.kt, which is the single source of truth. -->
+<resources>
+    <color name="surface_white">#FFFFFFFF</color>
+    <color name="brand_amber_500">#FFFFC107</color>
+    <color name="brand_neutral_900">#FF212121</color>
+</resources>

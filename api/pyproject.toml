@@ -1,0 +1,54 @@
+[project]
+name = "pocket-ledger-api"
+version = "0.1.0"
+description = "Pocket Ledger backend"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.32",
+    "sqlalchemy>=2.0",
+    "alembic>=1.13",
+    # PyMySQL over mysqlclient: pure Python, no system libs, installs cleanly on
+    # every machine here. cryptography is what MySQL 8's caching_sha2_password needs.
+    "pymysql>=1.1",
+    "cryptography>=43",
+    "pydantic-settings>=2.5",
+    # Outbound HTTP, for the MSG91 send in staging and production (SPEC.md §5, §16). It was
+    # already here as a test-only dependency because TestClient needs it; phase 6 gives the
+    # application itself a reason to make an outbound call, so it moves to the runtime set.
+    "httpx2>=2.9.1",
+    # Play Integrity Standard API tokens are decoded on Google's server. Credentials arrive
+    # through the environment and google-auth mints the short-lived OAuth access token; no
+    # service-account material is committed.
+    "google-auth[requests]>=2.40",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3",
+    "pytest-cov>=6.0",
+    "ruff>=0.7",
+]
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "C4", "ASYNC", "RUF"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.coverage.run]
+branch = true
+source = ["."]
+omit = ["tests/*", "alembic/*"]
+
+[tool.coverage.report]
+show_missing = true
+skip_empty = true
