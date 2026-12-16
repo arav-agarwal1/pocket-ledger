@@ -7,7 +7,7 @@ package dev.pocketledger.app.domain
  * > opt-in. No auto-switching on device locale. Persist the choice locally and to `account.locale`.
  *
  * Hindi has a complete `values-hi/strings.xml`; the existing selector persists, syncs and applies
- * it. Product's required native-speaker review is a launch sign-off on the resource copy.
+ * it. A native-speaker review of the resource copy is recommended before release.
  *
  * [tag] is a BCP-47 language tag: it is what goes in `account.locale` (§2, `VARCHAR(8)`), what
  * `app_state.locale` holds, and what the platform's own locale APIs speak. The three agreeing is

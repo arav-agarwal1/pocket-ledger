@@ -25,7 +25,7 @@ import javax.inject.Singleton
  * than left to follow a handset set to Marathi.
  *
  * `values-hi/strings.xml` now makes the resource change visible immediately. Product's
- * native-speaker review remains a launch sign-off on that copy, independent of this locale path.
+ * a native-speaker review of that copy is still recommended before release, independent of this locale path.
  */
 @Singleton
 class LocaleApplier

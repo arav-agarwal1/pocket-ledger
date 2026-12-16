@@ -13,9 +13,7 @@ dependencies = [
     "pymysql>=1.1",
     "cryptography>=43",
     "pydantic-settings>=2.5",
-    # Outbound HTTP, for the MSG91 send in staging and production (SPEC.md §5, §16). It was
-    # already here as a test-only dependency because TestClient needs it; phase 6 gives the
-    # application itself a reason to make an outbound call, so it moves to the runtime set.
+    # Outbound HTTP for the MSG91 send and Play Integrity verification (SPEC.md §5, §16).
     "httpx2>=2.9.1",
     # Play Integrity Standard API tokens are decoded on Google's server. Credentials arrive
     # through the environment and google-auth mints the short-lived OAuth access token; no
